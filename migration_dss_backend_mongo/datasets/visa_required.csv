@@ -1,0 +1,677 @@
+Passport,Destination,Requirement
+Australia,Australia,-1
+Australia,Austria,90
+Australia,Brazil,90
+Australia,Canada,eta
+Australia,China,30
+Australia,Denmark,90
+Australia,Finland,90
+Australia,France,90
+Australia,Germany,90
+Australia,India,e-visa
+Australia,Ireland,90
+Australia,Israel,90
+Australia,Japan,90
+Australia,Mexico,180
+Australia,Myanmar,e-visa
+Australia,Netherlands,90
+Australia,Norway,90
+Australia,Poland,90
+Australia,Singapore,visa free
+Australia,South Korea,90
+Australia,Spain,90
+Australia,Sweden,90
+Australia,Switzerland,90
+Australia,UAE,30
+Australia,United Kingdom,eta
+Australia,United States,eta
+Austria,Australia,eta
+Austria,Austria,-1
+Austria,Brazil,90
+Austria,Canada,eta
+Austria,China,30
+Austria,Denmark,visa free
+Austria,Finland,visa free
+Austria,France,visa free
+Austria,Germany,visa free
+Austria,India,e-visa
+Austria,Ireland,visa free
+Austria,Israel,90
+Austria,Japan,90
+Austria,Mexico,180
+Austria,Myanmar,e-visa
+Austria,Netherlands,visa free
+Austria,Norway,visa free
+Austria,Poland,visa free
+Austria,Singapore,90
+Austria,South Korea,90
+Austria,Spain,visa free
+Austria,Sweden,visa free
+Austria,Switzerland,visa free
+Austria,UAE,90
+Austria,United Kingdom,180
+Austria,United States,eta
+Brazil,Australia,e-visa
+Brazil,Austria,90
+Brazil,Brazil,-1
+Brazil,Canada,visa required
+Brazil,China,visa required
+Brazil,Denmark,90
+Brazil,Finland,90
+Brazil,France,90
+Brazil,Germany,90
+Brazil,India,e-visa
+Brazil,Ireland,90
+Brazil,Israel,90
+Brazil,Japan,90
+Brazil,Mexico,visa required
+Brazil,Myanmar,e-visa
+Brazil,Netherlands,90
+Brazil,Norway,90
+Brazil,Poland,90
+Brazil,Singapore,30
+Brazil,South Korea,eta
+Brazil,Spain,90
+Brazil,Sweden,90
+Brazil,Switzerland,90
+Brazil,UAE,90
+Brazil,United Kingdom,eta
+Brazil,United States,visa required
+Canada,Australia,eta
+Canada,Austria,90
+Canada,Brazil,90
+Canada,Canada,-1
+Canada,China,visa required
+Canada,Denmark,90
+Canada,Finland,90
+Canada,France,90
+Canada,Germany,90
+Canada,India,e-visa
+Canada,Ireland,90
+Canada,Israel,90
+Canada,Japan,90
+Canada,Mexico,180
+Canada,Myanmar,e-visa
+Canada,Netherlands,90
+Canada,Norway,90
+Canada,Poland,90
+Canada,Singapore,30
+Canada,South Korea,180
+Canada,Spain,90
+Canada,Sweden,90
+Canada,Switzerland,90
+Canada,UAE,90
+Canada,United Kingdom,eta
+Canada,United States,180
+China,Australia,e-visa
+China,Austria,visa required
+China,Brazil,visa required
+China,Canada,visa required
+China,China,-1
+China,Denmark,visa required
+China,Finland,visa required
+China,France,visa required
+China,Germany,visa required
+China,India,visa required
+China,Ireland,visa required
+China,Israel,visa required
+China,Japan,e-visa
+China,Mexico,visa required
+China,Myanmar,visa on arrival
+China,Netherlands,visa required
+China,Norway,visa required
+China,Poland,visa required
+China,Singapore,30
+China,South Korea,e-visa
+China,Spain,visa required
+China,Sweden,visa required
+China,Switzerland,visa required
+China,UAE,30
+China,United Kingdom,visa required
+China,United States,visa required
+Denmark,Australia,eta
+Denmark,Austria,visa free
+Denmark,Brazil,90
+Denmark,Canada,eta
+Denmark,China,30
+Denmark,Denmark,-1
+Denmark,Finland,visa free
+Denmark,France,visa free
+Denmark,Germany,visa free
+Denmark,India,e-visa
+Denmark,Ireland,visa free
+Denmark,Israel,90
+Denmark,Japan,90
+Denmark,Mexico,180
+Denmark,Myanmar,e-visa
+Denmark,Netherlands,visa free
+Denmark,Norway,visa free
+Denmark,Poland,visa free
+Denmark,Singapore,90
+Denmark,South Korea,90
+Denmark,Spain,visa free
+Denmark,Sweden,visa free
+Denmark,Switzerland,visa free
+Denmark,UAE,90
+Denmark,United Kingdom,180
+Denmark,United States,eta
+Finland,Australia,eta
+Finland,Austria,visa free
+Finland,Brazil,90
+Finland,Canada,eta
+Finland,China,30
+Finland,Denmark,visa free
+Finland,Finland,-1
+Finland,France,visa free
+Finland,Germany,visa free
+Finland,India,e-visa
+Finland,Ireland,visa free
+Finland,Israel,90
+Finland,Japan,90
+Finland,Mexico,180
+Finland,Myanmar,e-visa
+Finland,Netherlands,visa free
+Finland,Norway,visa free
+Finland,Poland,visa free
+Finland,Singapore,90
+Finland,South Korea,90
+Finland,Spain,visa free
+Finland,Sweden,visa free
+Finland,Switzerland,visa free
+Finland,UAE,90
+Finland,United Kingdom,180
+Finland,United States,eta
+France,Australia,eta
+France,Austria,visa free
+France,Brazil,90
+France,Canada,eta
+France,China,30
+France,Denmark,visa free
+France,Finland,visa free
+France,France,-1
+France,Germany,visa free
+France,India,e-visa
+France,Ireland,visa free
+France,Israel,90
+France,Japan,90
+France,Mexico,180
+France,Myanmar,e-visa
+France,Netherlands,visa free
+France,Norway,visa free
+France,Poland,visa free
+France,Singapore,90
+France,South Korea,90
+France,Spain,visa free
+France,Sweden,visa free
+France,Switzerland,visa free
+France,UAE,90
+France,United Kingdom,180
+France,United States,eta
+Germany,Australia,eta
+Germany,Austria,visa free
+Germany,Brazil,90
+Germany,Canada,eta
+Germany,China,30
+Germany,Denmark,visa free
+Germany,Finland,visa free
+Germany,France,visa free
+Germany,Germany,-1
+Germany,India,e-visa
+Germany,Ireland,visa free
+Germany,Israel,90
+Germany,Japan,90
+Germany,Mexico,180
+Germany,Myanmar,e-visa
+Germany,Netherlands,visa free
+Germany,Norway,visa free
+Germany,Poland,visa free
+Germany,Singapore,90
+Germany,South Korea,90
+Germany,Spain,visa free
+Germany,Sweden,visa free
+Germany,Switzerland,visa free
+Germany,UAE,90
+Germany,United Kingdom,180
+Germany,United States,eta
+India,Australia,e-visa
+India,Austria,visa required
+India,Brazil,visa required
+India,Canada,visa required
+India,China,visa required
+India,Denmark,visa required
+India,Finland,visa required
+India,France,visa required
+India,Germany,visa required
+India,India,-1
+India,Ireland,visa required
+India,Israel,visa required
+India,Japan,e-visa
+India,Mexico,visa required
+India,Myanmar,visa on arrival
+India,Netherlands,visa required
+India,Norway,visa required
+India,Poland,visa required
+India,Singapore,e-visa
+India,South Korea,e-visa
+India,Spain,visa required
+India,Sweden,visa required
+India,Switzerland,visa required
+India,UAE,e-visa
+India,United Kingdom,visa required
+India,United States,visa required
+Ireland,Australia,eta
+Ireland,Austria,visa free
+Ireland,Brazil,90
+Ireland,Canada,eta
+Ireland,China,30
+Ireland,Denmark,visa free
+Ireland,Finland,visa free
+Ireland,France,visa free
+Ireland,Germany,visa free
+Ireland,India,e-visa
+Ireland,Ireland,-1
+Ireland,Israel,90
+Ireland,Japan,90
+Ireland,Mexico,180
+Ireland,Myanmar,e-visa
+Ireland,Netherlands,visa free
+Ireland,Norway,visa free
+Ireland,Poland,visa free
+Ireland,Singapore,90
+Ireland,South Korea,90
+Ireland,Spain,visa free
+Ireland,Sweden,visa free
+Ireland,Switzerland,visa free
+Ireland,UAE,30
+Ireland,United Kingdom,visa free
+Ireland,United States,eta
+Israel,Australia,e-visa
+Israel,Austria,90
+Israel,Brazil,90
+Israel,Canada,eta
+Israel,China,visa required
+Israel,Denmark,90
+Israel,Finland,90
+Israel,France,90
+Israel,Germany,90
+Israel,India,e-visa
+Israel,Ireland,90
+Israel,Israel,-1
+Israel,Japan,90
+Israel,Mexico,180
+Israel,Myanmar,e-visa
+Israel,Netherlands,90
+Israel,Norway,90
+Israel,Poland,90
+Israel,Singapore,30
+Israel,South Korea,90
+Israel,Spain,90
+Israel,Sweden,90
+Israel,Switzerland,90
+Israel,UAE,90
+Israel,United Kingdom,eta
+Israel,United States,eta
+Japan,Australia,eta
+Japan,Austria,90
+Japan,Brazil,90
+Japan,Canada,eta
+Japan,China,30
+Japan,Denmark,90
+Japan,Finland,90
+Japan,France,90
+Japan,Germany,90
+Japan,India,visa on arrival
+Japan,Ireland,90
+Japan,Israel,90
+Japan,Japan,-1
+Japan,Mexico,180
+Japan,Myanmar,e-visa
+Japan,Netherlands,90
+Japan,Norway,90
+Japan,Poland,90
+Japan,Singapore,30
+Japan,South Korea,90
+Japan,Spain,90
+Japan,Sweden,90
+Japan,Switzerland,90
+Japan,UAE,30
+Japan,United Kingdom,eta
+Japan,United States,eta
+Mexico,Australia,e-visa
+Mexico,Austria,90
+Mexico,Brazil,90
+Mexico,Canada,visa required
+Mexico,China,visa required
+Mexico,Denmark,90
+Mexico,Finland,90
+Mexico,France,90
+Mexico,Germany,90
+Mexico,India,e-visa
+Mexico,Ireland,90
+Mexico,Israel,90
+Mexico,Japan,90
+Mexico,Mexico,-1
+Mexico,Myanmar,e-visa
+Mexico,Netherlands,90
+Mexico,Norway,90
+Mexico,Poland,90
+Mexico,Singapore,30
+Mexico,South Korea,eta
+Mexico,Spain,90
+Mexico,Sweden,90
+Mexico,Switzerland,90
+Mexico,UAE,180
+Mexico,United Kingdom,eta
+Mexico,United States,visa required
+Myanmar,Australia,e-visa
+Myanmar,Austria,visa required
+Myanmar,Brazil,visa required
+Myanmar,Canada,visa required
+Myanmar,China,visa required
+Myanmar,Denmark,visa required
+Myanmar,Finland,visa required
+Myanmar,France,visa required
+Myanmar,Germany,visa required
+Myanmar,India,e-visa
+Myanmar,Ireland,visa required
+Myanmar,Israel,visa required
+Myanmar,Japan,visa required
+Myanmar,Mexico,visa required
+Myanmar,Myanmar,-1
+Myanmar,Netherlands,visa required
+Myanmar,Norway,visa required
+Myanmar,Poland,visa required
+Myanmar,Singapore,30
+Myanmar,South Korea,e-visa
+Myanmar,Spain,visa required
+Myanmar,Sweden,visa required
+Myanmar,Switzerland,visa required
+Myanmar,UAE,e-visa
+Myanmar,United Kingdom,visa required
+Myanmar,United States,visa required
+Netherlands,Australia,eta
+Netherlands,Austria,visa free
+Netherlands,Brazil,90
+Netherlands,Canada,eta
+Netherlands,China,30
+Netherlands,Denmark,visa free
+Netherlands,Finland,visa free
+Netherlands,France,visa free
+Netherlands,Germany,visa free
+Netherlands,India,e-visa
+Netherlands,Ireland,visa free
+Netherlands,Israel,90
+Netherlands,Japan,90
+Netherlands,Mexico,180
+Netherlands,Myanmar,e-visa
+Netherlands,Netherlands,-1
+Netherlands,Norway,visa free
+Netherlands,Poland,visa free
+Netherlands,Singapore,90
+Netherlands,South Korea,90
+Netherlands,Spain,visa free
+Netherlands,Sweden,visa free
+Netherlands,Switzerland,visa free
+Netherlands,UAE,90
+Netherlands,United Kingdom,180
+Netherlands,United States,eta
+Norway,Australia,eta
+Norway,Austria,visa free
+Norway,Brazil,90
+Norway,Canada,eta
+Norway,China,30
+Norway,Denmark,visa free
+Norway,Finland,visa free
+Norway,France,visa free
+Norway,Germany,visa free
+Norway,India,e-visa
+Norway,Ireland,visa free
+Norway,Israel,90
+Norway,Japan,90
+Norway,Mexico,180
+Norway,Myanmar,e-visa
+Norway,Netherlands,visa free
+Norway,Norway,-1
+Norway,Poland,visa free
+Norway,Singapore,90
+Norway,South Korea,90
+Norway,Spain,visa free
+Norway,Sweden,visa free
+Norway,Switzerland,visa free
+Norway,UAE,90
+Norway,United Kingdom,180
+Norway,United States,eta
+Poland,Australia,eta
+Poland,Austria,visa free
+Poland,Brazil,90
+Poland,Canada,eta
+Poland,China,30
+Poland,Denmark,visa free
+Poland,Finland,visa free
+Poland,France,visa free
+Poland,Germany,visa free
+Poland,India,e-visa
+Poland,Ireland,visa free
+Poland,Israel,90
+Poland,Japan,90
+Poland,Mexico,180
+Poland,Myanmar,e-visa
+Poland,Netherlands,visa free
+Poland,Norway,visa free
+Poland,Poland,-1
+Poland,Singapore,90
+Poland,South Korea,90
+Poland,Spain,visa free
+Poland,Sweden,visa free
+Poland,Switzerland,visa free
+Poland,UAE,90
+Poland,United Kingdom,180
+Poland,United States,eta
+Singapore,Australia,eta
+Singapore,Austria,90
+Singapore,Brazil,30
+Singapore,Canada,eta
+Singapore,China,30
+Singapore,Denmark,90
+Singapore,Finland,90
+Singapore,France,90
+Singapore,Germany,90
+Singapore,India,e-visa
+Singapore,Ireland,90
+Singapore,Israel,90
+Singapore,Japan,90
+Singapore,Mexico,180
+Singapore,Myanmar,30
+Singapore,Netherlands,90
+Singapore,Norway,90
+Singapore,Poland,90
+Singapore,Singapore,-1
+Singapore,South Korea,90
+Singapore,Spain,90
+Singapore,Sweden,90
+Singapore,Switzerland,90
+Singapore,UAE,30
+Singapore,United Kingdom,eta
+Singapore,United States,eta
+South Korea,Australia,eta
+South Korea,Austria,90
+South Korea,Brazil,90
+South Korea,Canada,eta
+South Korea,China,30
+South Korea,Denmark,90
+South Korea,Finland,90
+South Korea,France,90
+South Korea,Germany,90
+South Korea,India,visa on arrival
+South Korea,Ireland,90
+South Korea,Israel,90
+South Korea,Japan,90
+South Korea,Mexico,180
+South Korea,Myanmar,e-visa
+South Korea,Netherlands,90
+South Korea,Norway,90
+South Korea,Poland,90
+South Korea,Singapore,90
+South Korea,South Korea,-1
+South Korea,Spain,90
+South Korea,Sweden,90
+South Korea,Switzerland,90
+South Korea,UAE,90
+South Korea,United Kingdom,eta
+South Korea,United States,eta
+Spain,Australia,eta
+Spain,Austria,visa free
+Spain,Brazil,90
+Spain,Canada,eta
+Spain,China,30
+Spain,Denmark,visa free
+Spain,Finland,visa free
+Spain,France,visa free
+Spain,Germany,visa free
+Spain,India,e-visa
+Spain,Ireland,visa free
+Spain,Israel,90
+Spain,Japan,90
+Spain,Mexico,180
+Spain,Myanmar,e-visa
+Spain,Netherlands,visa free
+Spain,Norway,visa free
+Spain,Poland,visa free
+Spain,Singapore,90
+Spain,South Korea,90
+Spain,Spain,-1
+Spain,Sweden,visa free
+Spain,Switzerland,visa free
+Spain,UAE,90
+Spain,United Kingdom,180
+Spain,United States,eta
+Sweden,Australia,eta
+Sweden,Austria,visa free
+Sweden,Brazil,90
+Sweden,Canada,eta
+Sweden,China,visa required
+Sweden,Denmark,visa free
+Sweden,Finland,visa free
+Sweden,France,visa free
+Sweden,Germany,visa free
+Sweden,India,e-visa
+Sweden,Ireland,visa free
+Sweden,Israel,90
+Sweden,Japan,90
+Sweden,Mexico,180
+Sweden,Myanmar,e-visa
+Sweden,Netherlands,visa free
+Sweden,Norway,visa free
+Sweden,Poland,visa free
+Sweden,Singapore,90
+Sweden,South Korea,90
+Sweden,Spain,visa free
+Sweden,Sweden,-1
+Sweden,Switzerland,visa free
+Sweden,UAE,90
+Sweden,United Kingdom,180
+Sweden,United States,eta
+Switzerland,Australia,eta
+Switzerland,Austria,visa free
+Switzerland,Brazil,90
+Switzerland,Canada,eta
+Switzerland,China,30
+Switzerland,Denmark,visa free
+Switzerland,Finland,visa free
+Switzerland,France,visa free
+Switzerland,Germany,visa free
+Switzerland,India,e-visa
+Switzerland,Ireland,visa free
+Switzerland,Israel,90
+Switzerland,Japan,90
+Switzerland,Mexico,180
+Switzerland,Myanmar,e-visa
+Switzerland,Netherlands,visa free
+Switzerland,Norway,visa free
+Switzerland,Poland,visa free
+Switzerland,Singapore,90
+Switzerland,South Korea,90
+Switzerland,Spain,visa free
+Switzerland,Sweden,visa free
+Switzerland,Switzerland,-1
+Switzerland,UAE,90
+Switzerland,United Kingdom,180
+Switzerland,United States,eta
+UAE,Australia,e-visa
+UAE,Austria,90
+UAE,Brazil,90
+UAE,Canada,eta
+UAE,China,30
+UAE,Denmark,90
+UAE,Finland,90
+UAE,France,90
+UAE,Germany,90
+UAE,India,visa on arrival
+UAE,Ireland,90
+UAE,Israel,90
+UAE,Japan,30
+UAE,Mexico,180
+UAE,Myanmar,visa required
+UAE,Netherlands,90
+UAE,Norway,90
+UAE,Poland,90
+UAE,Singapore,30
+UAE,South Korea,90
+UAE,Spain,90
+UAE,Sweden,90
+UAE,Switzerland,90
+UAE,UAE,-1
+UAE,United Kingdom,eta
+UAE,United States,visa required
+United Kingdom,Australia,eta
+United Kingdom,Austria,90
+United Kingdom,Brazil,90
+United Kingdom,Canada,eta
+United Kingdom,China,visa required
+United Kingdom,Denmark,90
+United Kingdom,Finland,90
+United Kingdom,France,90
+United Kingdom,Germany,90
+United Kingdom,India,e-visa
+United Kingdom,Ireland,visa free
+United Kingdom,Israel,90
+United Kingdom,Japan,90
+United Kingdom,Mexico,180
+United Kingdom,Myanmar,e-visa
+United Kingdom,Netherlands,90
+United Kingdom,Norway,90
+United Kingdom,Poland,90
+United Kingdom,Singapore,visa free
+United Kingdom,South Korea,90
+United Kingdom,Spain,90
+United Kingdom,Sweden,90
+United Kingdom,Switzerland,90
+United Kingdom,UAE,30
+United Kingdom,United Kingdom,-1
+United Kingdom,United States,eta
+United States,Australia,eta
+United States,Austria,90
+United States,Brazil,90
+United States,Canada,180
+United States,China,e-visa
+United States,Denmark,90
+United States,Finland,90
+United States,France,90
+United States,Germany,90
+United States,India,e-visa
+United States,Ireland,90
+United States,Israel,90
+United States,Japan,90
+United States,Mexico,180
+United States,Myanmar,e-visa
+United States,Netherlands,90
+United States,Norway,90
+United States,Poland,90
+United States,Singapore,visa free
+United States,South Korea,90
+United States,Spain,90
+United States,Sweden,90
+United States,Switzerland,90
+United States,UAE,30
+United States,United Kingdom,eta
+United States,United States,-1

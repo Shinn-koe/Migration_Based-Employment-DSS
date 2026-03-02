@@ -1,0 +1,27 @@
+country,cost_of_living_index,rent_index,groceries_index,restaurant_price_index,local_purchasing_power_index,source,collected_date
+Australia,67.9,33.7,76.5,65.6,137.3,Numbeo,2026
+Austria,71.3,25.1,72.6,71.5,120,Numbeo,2026
+Brazil,30.1,8.5,30,26,46.1,Numbeo,2026
+Canada,63,31.5,69.6,64.1,119.4,Numbeo,2026
+China,30.5,10.4,34.7,21,94,Numbeo,2026
+Denmark,78.9,28.9,72.7,93.7,146.6,Numbeo,2026
+Finland,69,21.9,68.7,74.1,129.4,Numbeo,2026
+France,67.7,22.3,73.2,66.2,118.5,Numbeo,2026
+Germany,68.7,24.6,64.9,66.9,138.3,Numbeo,2026
+India,18.9,4.3,21.6,15.6,76.4,Numbeo,2026
+Ireland,70.6,43.8,68.8,76.6,114.4,Numbeo,2026
+Israel,79.7,31.2,74,89.9,119.6,Numbeo,2026
+Japan,47.5,14.7,56.8,30.3,118.3,Numbeo,2026
+Mexico,42.6,17.8,46.6,43.6,48.4,Numbeo,2026
+Myanmar,38,11.1,38.2,16.3,19.8,Numbeo,2026
+Netherlands,73.4,38.7,66.9,81.6,131.9,Numbeo,2026
+Norway,83.7,29.2,85.4,88.6,124.7,Numbeo,2026
+Poland,47.3,18.4,41.1,48.1,97.1,Numbeo,2026
+Singapore,87.7,73.1,77.3,55.5,105.5,Numbeo,2026
+South Korea,61.6,16.1,77.5,35.8,111.5,Numbeo,2026
+Spain,51.6,23.2,50.6,55.1,104.4,Numbeo,2026
+Sweden,68,22.6,68.4,70.8,133.5,Numbeo,2026
+Switzerland,110.7,51.5,109.7,111.3,170.6,Numbeo,2026
+UAE,55.2,39.6,44.4,56.5,126.4,Numbeo,2026
+United Kingdom,67.8,32.1,62.8,72.9,122.6,Numbeo,2026
+United States,68.8,40.7,74,72.8,146,Numbeo,2026
